@@ -1,4 +1,4 @@
-FROM ghcr.io/dnscontrol/dnscontrol:5.10.1@sha256:6d8dacbfbc60045e5c2fd99a5b8e243171b795f207db74ebd5998664ce8bcf28
+FROM ghcr.io/dnscontrol/dnscontrol:5.11.0@sha256:101335f4113acf398033e3978ca525bda277d383f7a03b0c5587bd5ecef73a67
 
 LABEL repository="https://github.com/Jniklas2/DNSControl-Action"
 LABEL maintainer="Jniklas2 <github@sl.crcr.tech>"
